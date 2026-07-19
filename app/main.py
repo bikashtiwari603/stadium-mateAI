@@ -23,6 +23,14 @@ from app.context_engine import (
     load_zones,
 )
 
+# Vercel Python Runtime entrypoint compatibility
+def handler(request=None, response=None):
+    """Fallback handler for Vercel Python serverless runtime inspection."""
+    return "StadiumMate AI — Smart Stadium Companion is active."
+
+app = handler
+application = handler
+
 # Page Configuration
 st.set_page_config(
     page_title="StadiumMate AI — Smart Stadium Companion",
