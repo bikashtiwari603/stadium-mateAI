@@ -1,0 +1,57 @@
+{
+  "_comment": "SIMULATED DATA — In production this feed would be sourced from FIFA venue IoT sensors, crowd management APIs, and real-time transit systems. Refresh interval: 30 seconds.",
+  "snapshot_time": "2026-07-19T19:42:00Z",
+  "venue": {
+    "name": "SoFi Stadium",
+    "city": "Los Angeles",
+    "match": "USA vs Mexico",
+    "capacity": 70000
+  },
+  "kickoff_in_minutes": 18,
+  "current_zone": "Gate 3 Plaza",
+  "crowd_density": {
+    "Gate 1": "low",
+    "Gate 2": "medium",
+    "Gate 3": "high",
+    "Gate 5": "low",
+    "Gate 7": "medium",
+    "Gate 9": "high",
+    "Gate 11": "medium"
+  },
+  "zone_occupancy_pct": {
+    "North Plaza": 85,
+    "South Plaza": 45,
+    "East Concourse": 72,
+    "West Concourse": 38,
+    "Fan Zone A": 91,
+    "Fan Zone B": 55
+  },
+  "transport": {
+    "Metro Line A (Stadium Station)": "on_time",
+    "Metro Line B (Downtown Express)": "delayed_10min",
+    "Bus Route 42": "on_time",
+    "Bus Route 17 (Accessible)": "on_time",
+    "Rideshare Drop-off Zone": "congested"
+  },
+  "weather": {
+    "condition": "sunny",
+    "temp_c": 28,
+    "humidity_pct": 52,
+    "heat_index": "moderate",
+    "uv_index": 6,
+    "wind_speed_kmh": 12
+  },
+  "active_announcements": [
+    "Accessible entry at Gate 5 is fully operational — priority boarding available.",
+    "Fan Zone A temporarily at capacity — please proceed to Fan Zone B.",
+    "Metro Line B running 10 minutes late — plan accordingly."
+  ],
+  "security_checkpoints": {
+    "Gate 1": "open",
+    "Gate 3": "open_long_queue",
+    "Gate 5": "open_accessible",
+    "Gate 7": "open",
+    "Gate 9": "open_long_queue",
+    "Gate 11": "open"
+  }
+}

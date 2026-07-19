@@ -1,0 +1,78 @@
+{
+  "_comment": "SIMULATED DATA — In production, zone metadata would be maintained by venue operations and updated pre-match by FIFA stadium managers.",
+  "sections": {
+    "Section A": {
+      "nearest_gates": ["Gate 1", "Gate 2"],
+      "accessible_gate": "Gate 1",
+      "level": "Lower Bowl",
+      "concourse": "North Plaza"
+    },
+    "Section B": {
+      "nearest_gates": ["Gate 2", "Gate 3"],
+      "accessible_gate": "Gate 5",
+      "level": "Lower Bowl",
+      "concourse": "North Plaza"
+    },
+    "Section C": {
+      "nearest_gates": ["Gate 3", "Gate 5"],
+      "accessible_gate": "Gate 5",
+      "level": "Lower Bowl",
+      "concourse": "East Concourse"
+    },
+    "Section D": {
+      "nearest_gates": ["Gate 5", "Gate 7"],
+      "accessible_gate": "Gate 5",
+      "level": "Club Level",
+      "concourse": "West Concourse"
+    },
+    "Section E": {
+      "nearest_gates": ["Gate 7", "Gate 9"],
+      "accessible_gate": "Gate 7",
+      "level": "Upper Bowl",
+      "concourse": "South Plaza"
+    },
+    "Section F": {
+      "nearest_gates": ["Gate 9", "Gate 11"],
+      "accessible_gate": "Gate 11",
+      "level": "Upper Bowl",
+      "concourse": "South Plaza"
+    }
+  },
+  "accessible_restrooms": {
+    "North Plaza": "Level 1, near Gate 1 — 50m from main entrance",
+    "East Concourse": "Level 1, near Gate 5 — 30m past security",
+    "West Concourse": "Level 1, near Gate 7 — adjacent to elevator bank",
+    "South Plaza": "Level 1, near Gate 11 — 40m from turnstiles"
+  },
+  "sensory_friendly_zones": [
+    {
+      "name": "Quiet Room A",
+      "location": "Gate 5 — Level 1, Room 112",
+      "capacity": 20,
+      "amenities": ["noise-cancelling environment", "dimmed lighting", "seating"]
+    },
+    {
+      "name": "Quiet Room B",
+      "location": "Gate 11 — Level 1, Room 207",
+      "capacity": 15,
+      "amenities": ["noise-cancelling environment", "dimmed lighting", "seating"]
+    }
+  ],
+  "accessible_routes": {
+    "Gate 5 to Section C": "Enter Gate 5 → elevator to Level 1 → follow blue tactile floor path → Section C accessible seating",
+    "Gate 1 to Section A": "Enter Gate 1 → ramp access → Level 1 → Section A row 1 accessible bay",
+    "Gate 7 to Section D": "Enter Gate 7 → elevator B → Level 2 Club → Section D accessible row",
+    "Gate 11 to Section F": "Enter Gate 11 → ramp C → Level 3 → Section F wheelchair bays"
+  },
+  "food_concessions": {
+    "North Plaza": ["Hot dogs", "Nachos", "Beer", "Water"],
+    "East Concourse": ["International cuisine", "Halal options", "Vegan options", "Soft drinks"],
+    "West Concourse": ["Pizza", "Burgers", "Smoothies"],
+    "South Plaza": ["Tacos", "Sandwiches", "Coffee", "Juice"]
+  },
+  "first_aid_stations": {
+    "North Plaza": "Gate 2 — marked with red cross, staffed",
+    "East Concourse": "Gate 5 — marked with red cross, staffed",
+    "South Plaza": "Gate 9 — marked with red cross, staffed"
+  }
+}

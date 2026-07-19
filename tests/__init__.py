@@ -1,0 +1,1 @@
+# StadiumMate tests package

@@ -1,0 +1,13 @@
+{
+  "_comment": "SIMULATED DATA — In production, this profile would be loaded from the fan's FIFA+ account with real-time accessibility registration verified at ticket purchase.",
+  "fan_id": "fan_demo_001",
+  "seat_section": "Section C",
+  "seat_row": "12",
+  "seat_number": "24",
+  "preferred_language": "auto",
+  "accessibility_needs": ["wheelchair"],
+  "dietary_preferences": ["halal"],
+  "loyalty_tier": "Gold",
+  "notifications_enabled": true,
+  "first_visit_to_venue": false
+}
